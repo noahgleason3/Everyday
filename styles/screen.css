@@ -1,14 +1,20 @@
 body {
-    font-family: Helvetica, sans-serif;
-    color: #EAE8FF;
-    background: #2D3142;
-    padding: 0 40px;
-    text-align: center;
+  background-image: url("/images/picture.png");
+  background-size: cover;
+  background-color: black;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
 }
 
 nav {
     margin: 40px auto 0 auto;
-    width: 250px;
+    width: 100px;
     border-radius: 50px;
     background: #212431;
 }
@@ -18,6 +24,14 @@ nav ul {
     justify-content: space-evenly;
     margin: 0;
     padding: 0;
+}
+
+.things {
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px auto;
+  display: inline-block;
 }
 
 nav ul li {
@@ -38,18 +52,41 @@ h1 {
     letter-spacing: -2px;
 }
 
-h1 strong {
+h1 .highlight {
     background: rgb(34,193,195);
     background: linear-gradient(45deg, rgb(152, 60, 60) 0%, rgba(253,187,45,1) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 } 
 
-
-img.me {
+.text.things{
+    background: rgb(34,193,195);
+    background: linear-gradient(45deg, rgb(152, 60, 60) 0%, rgba(253,187,45,1) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+img.meToo {
     border-radius: 20px;
 }
-img.meToo{
-    border-radius: 20px;
-    opacity: 0.5;
+
+img {
+  width: 400px;      
+  height: auto;       
+  border-radius: 12px;
+}
+@media (max-width: 600px) {
+  img {
+    width: 90%;       
+    height: auto;    
+  }
+}
+
+.description-box {
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 15px;
+  padding: 25px;
+  margin: 30px auto;
+  display: inline-block;
+  text-align: center;
+  max-width: 800px;
 }
