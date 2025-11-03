@@ -1,7 +1,14 @@
 ---
-layout: layout.liquid
-title: 11ty Boilerplate
+title: Everyday Carry
+layout: layouts/layout.liquid
 ---
 
-<h1>My<strong>Everyday</strong>Items</h1>
-<img class="meToo" src="images/picture.jpeg" />
+<div class="things-container">
+  <h1><span class="highlight">Everyday Carrys</span></h1>
+
+  <div class="things">
+    {% thingCard "Water Bottle", "Cards + ID", "/images/bottle.png", "/bottle/"%}
+    {% thingCard "Keys", "Car + house", "/images/keys.png", "/keys/" %}
+    {% thingCard "AirPods", "Music + calls", "/images/airpods.png", "/airpods/" %}
+  </div>
+</div>
